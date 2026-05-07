@@ -9319,7 +9319,7 @@ function LMap(container, mapState, options) {
                 this.ajaxClusterMarkers.clearLayers();
                 break;
             case WEEK_BOMBS_ID:
-                this.refreshTMSLayer(this.bombMapSheets, WEEK_BOMBS_MAPS_ID, 'jpeg');
+                this.refreshTMSLayer(this.bombMapSheets, WEEK_BOMBS_MAPS_ID, 'png');
                 this._addLayer(this.bombMapSheets, this._dataState.visibility.bombMapSheets);
                 this.refreshTMSLayer(this.bombsWMSLayer, WEEK_BOMBS_ID, 'png', true);
                 this._addLayer(this.bombsWMSLayer, this._dataState.visibility.bombs);
@@ -9327,7 +9327,7 @@ function LMap(container, mapState, options) {
                 this.ajaxClusterMarkers.clearLayers();
                 break;
             case AGG_BOMBS_ID:
-                this.refreshTMSLayer(this.bombMapSheets, AGG_BOMBS_MAPS_ID, 'jpeg');
+                this.refreshTMSLayer(this.bombMapSheets, AGG_BOMBS_MAPS_ID, 'png');
                 this._addLayer(this.bombMapSheets, this._dataState.visibility.bombMapSheets);
                 this.refreshTMSLayer(this.bombsWMSLayer, AGG_BOMBS_ID, 'png', true);
                 this._addLayer(this.bombsWMSLayer, this._dataState.visibility.bombs);

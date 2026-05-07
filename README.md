@@ -119,7 +119,7 @@ docker compose up --build
 
 ### GeoWebCache to TMS static tile caching
 
-To seed the tiles using GeoWebCache (GWC), go to the Tilesets page, click seed, choose zoom levels 5-14, and start.
+To seed the tiles using GeoWebCache (GWC), go to the Tilesets page, click seed, choose zoom levels 5-14 (or 5-17 for raster maps), and start.
 
 To copy tiles cached by GeoWebCache into a static TMS directory structure:
 

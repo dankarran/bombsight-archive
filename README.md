@@ -28,9 +28,7 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   * Missing all /bombs/* detail pages ([sample](http://bombsight-web.s3-website-eu-west-1.amazonaws.com/bombs/10016/))
 * Mapping and data
   * Geoserver needs restarting/replacing (possibly with static)
-  * Bombs datasets missing address reverse geocoding
   * Raster layers need to be recovered
-  * Defence sites layer needs to be recovered
 * Background mapping provider
   * Base map provider should be replaced with new provider (currently OpenStreetMap, previously Carto)
   * Nominatim geocoder should be replaced with new provider (currently OpenStreetMap, previously Mapquest)

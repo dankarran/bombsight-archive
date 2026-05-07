@@ -42,14 +42,14 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   
 ## Data snapshot
 
-| Dataset                                                | Layer Name                             | Type   | File                                                                                                                       |
-|--------------------------------------------------------|----------------------------------------|--------|----------------------------------------------------------------------------------------------------------------------------|
-| First Night of the Blitz (7 Sep 1940)                  | day_bomb                               | Point  | [CSV](data/csv/day-bomb.csv)<br>[GeoJSON](data/geojson/day-bomb.geojson)<br>[GeoPackage](data/geopackage/day-bomb.gpkg)    |
-| Aggregate Bomb Census points (7 Oct 1940 - 6 Jun 1941) | agg_bomb                               | Point  | [CSV](data/csv/agg-bomb.csv)<br>[GeoJSON](data/geojson/agg-bomb.geojson)<br>[GeoPackage](data/geopackage/agg-bomb.gpkg)    |
-| Aggregate Bomb Census map (7 Oct 1940 - 6 Jun 1941)    | agg_mosaic_auto_contrast_sharpen_15    | Raster | TBC                                                                                                                        |
-| Weekly Bomb Census points (7-14 Oct 1940)              | week_bomb                              | Point  | [CSV](data/csv/week-bomb.csv)<br>[GeoJSON](data/geojson/week-bomb.geojson)<br>[GeoPackage](data/geopackage/week-bomb.gpkg) |
-| Weekly Bomb Census map (7-14 Oct 1940)                 | weekly_mosaic_auto_contrast_sharpen_15 | Raster | TBC                                                                                                                        |
-| Defence Sites                                          | defence_site                           | Point  | TBC                                                                                                                        |
+| Dataset                                                | Layer Name                             | Type   | File                                                                                                                                |
+|--------------------------------------------------------|----------------------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------|
+| First Night of the Blitz (7 Sep 1940)                  | day_bomb                               | Point  | [CSV](data/csv/day_bomb.csv)<br>[GeoJSON](data/geojson/day_bomb.geojson)<br>[GeoPackage](data/geopackage/day_bomb.gpkg)             |
+| Aggregate Bomb Census points (7 Oct 1940 - 6 Jun 1941) | agg_bomb                               | Point  | [CSV](data/csv/agg_bomb.csv)<br>[GeoJSON](data/geojson/agg_bomb.geojson)<br>[GeoPackage](data/geopackage/agg_bomb.gpkg)             |
+| Aggregate Bomb Census map (7 Oct 1940 - 6 Jun 1941)    | agg_mosaic_auto_contrast_sharpen_15    | Raster | TBC                                                                                                                                 |
+| Weekly Bomb Census points (7-14 Oct 1940)              | week_bomb                              | Point  | [CSV](data/csv/week_bomb.csv)<br>[GeoJSON](data/geojson/week_bomb.geojson)<br>[GeoPackage](data/geopackage/week_bomb.gpkg)          |
+| Weekly Bomb Census map (7-14 Oct 1940)                 | weekly_mosaic_auto_contrast_sharpen_15 | Raster | TBC                                                                                                                                 |
+| Defence Sites                                          | defence_site                           | Point  | [CSV](data/csv/defence_site.csv)<br>[GeoJSON](data/geojson/defence_site.geojson)<br>[GeoPackage](data/geopackage/defence_site.gpkg) |
 
 ## Terms of use
 

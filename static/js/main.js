@@ -8970,6 +8970,8 @@ function newAlert(type, message) {
     });
 }
 
+var DEFAULT_ZOOM = (typeof DEFAULT_ZOOM === "undefined") ? 15 : DEFAULT_ZOOM;
+var MAX_ZOOM = (typeof MAX_ZOOM === "undefined") ? 17 : MAX_ZOOM;
 var STATIC_PREFIX = (typeof STATIC_PREFIX === "undefined") ? 'https://bombsight-static.s3.eu-west-1.amazonaws.com/static/' : STATIC_PREFIX;
 var HYBRID_BASE_TEXT = (typeof HYBRID_BASE_TEXT === "undefined") ? 'Satellite View' : HYBRID_BASE_TEXT;
 var OSM_BASE_TEXT = (typeof OSM_BASE_TEXT === "undefined") ? 'Street Map View' : OSM_BASE_TEXT;
@@ -8998,8 +9000,8 @@ function LMap(container, mapState, options) {
     };
     this._mapOptions = (typeof options === "undefined") ? {
         center: new L.LatLng(51.505, -0.09),
-        zoom: 15,
-        maxZoom: 17,
+        zoom: DEFAULT_ZOOM,
+        maxZoom: MAX_ZOOM,
         minZoom: 5,
         zoomControl: false,
         panControl: false,
@@ -9051,7 +9053,7 @@ function LMap(container, mapState, options) {
     });
     this.bombMapSheets.name = BOMB_MAPS_TEXT;
     this.osmBaseLayer = new L.TileLayer(BACKGROUND_URL, {
-        maxZoom: 18,
+        maxZoom: MAX_ZOOM,
         attribution: BACKGROUND_ATTRIBUTION
     });
     this.osmBaseLayer.name = OSM_BASE_TEXT;

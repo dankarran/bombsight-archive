@@ -28,8 +28,10 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   * Missing all /bombs/* detail pages ([sample](http://bombsight-web.s3-website-eu-west-1.amazonaws.com/bombs/10016/))
 * Mapping and data
   * Geoserver needs restarting/replacing (possibly with static)
-  * Raster layers need to be recovered
   * Update Leaflet to newer version (currently 0.4.5!)
+  * Area pages
+    * Add bomb layers to zoom 15 (for smaller wards)
+    * Fix live/TMS usage when switching between tabs
 * Background mapping provider
   * Base map provider should be replaced with new provider (currently OpenStreetMap, previously Carto)
   * Nominatim geocoder should be replaced with new provider (currently OpenStreetMap, previously Mapquest)

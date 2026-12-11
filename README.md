@@ -32,7 +32,6 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   * Update Leaflet to newer version (currently 0.4.5!)
   * Area pages
     * Add bomb layers to zoom 15 (for smaller wards)
-    * Fix live/TMS usage when switching between tabs
 * Background mapping provider
   * Base map provider should be replaced with new provider (currently OpenStreetMap, previously Carto)
   * Nominatim geocoder should be replaced with new provider (currently OpenStreetMap, previously Mapquest)

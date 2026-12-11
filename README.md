@@ -41,7 +41,21 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   * AddThis needs removing
   * Google Analytics may need updating
   * Google Ads needs updating
-  
+
+### Data issues to investigate
+
+* First Night of the Blitz (`day_bomb`)
+  * **Raster tiles and markers use different versions of the data.** The raster tiles in `static/tms/prod_day_bomb` (zoom 14 and below) were seeded on 17 April 2026 from an older export: 676 records, IDs 148–823, all created 19 February 2012. The current dataset in `data/` and `static/vector/prod_day_bomb` (zoom 15 and above) has 843 records, IDs 37962–38804, last modified 26 November 2012, with reverse-geocoded addresses. Only about 200 bombs are within 10 m of each other in the two versions, so markers seem to jump when crossing between zoom 14 and 15.
+  * **Both versions have failed geocodes.**
+    * Current version: 105 records sit at `-7.5572, 49.7673`, in the sea off the Isles of Scilly, which looks like a "United Kingdom" fallback point. One record (ID 38329, "North Side Import Dock, West India Docks") is in Chicago, at `-87.6334, 41.9003`.
+    * Old version: 148 records are piled on `-0.079302, 51.524689` and 113 on `-0.12777, 51.500302` (central Westminster, the generic "London" point).
+  * **Where geocoding worked, the current version looks more accurate.** For example, Narrow Street, Limehouse and Eade Road, Harringay are correct in the new version, but placed on the generic points in the old one.
+  * **Possible fix:** use the current version, re-geocode the failed records (perhaps using the old coordinates where those aren't fallback points), then regenerate both the raster and vector tiles from the same file.
+  * **Times differ by exactly 5 hours between the two versions** (e.g. 18:08 vs 23:08 UTC for the same incident). Check the time zone handling, and which one matches the source.
+* Weekly Bomb Census points (`week_bomb`): IDs changed between exports, but all 1,920 points are within 10 m of each other. Raster and markers agree, so no action is needed.
+* Aggregate Bomb Census points (`agg_bomb`): the current export rounds coordinates to 4 decimal places, which moves points by at most 7 m from the older export. Raster and markers agree, so no action is needed.
+* Defence Sites (`defence_site`): `address` and `address_road` are empty for all 756 records. All `source_url` values are wrapped in stray quote marks.
+
 ## Data snapshot
 
 | Dataset                                                | Layer Name                             | Type   | Files                                                                                                                               |

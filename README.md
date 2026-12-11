@@ -45,6 +45,7 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
 ### Data issues to investigate
 
 * First Night of the Blitz (`day_bomb`)
+  * **Currently hidden on the site.** The home page map leaves it out of the dataset menu (set `DAY_BOMBS_ENABLED = true` in `web/index.html` to bring it back), and the "First 24h" tabs on the area pages under `web/explore/` are commented out.
   * **Raster tiles and markers use different versions of the data.** The raster tiles in `static/tms/prod_day_bomb` (zoom 14 and below) were seeded on 17 April 2026 from an older export: 676 records, IDs 148–823, all created 19 February 2012. The current dataset in `data/` and `static/vector/prod_day_bomb` (zoom 15 and above) has 843 records, IDs 37962–38804, last modified 26 November 2012, with reverse-geocoded addresses. Only about 200 bombs are within 10 m of each other in the two versions, so markers seem to jump when crossing between zoom 14 and 15.
   * **Both versions have failed geocodes.**
     * Current version: 105 records sit at `-7.5572, 49.7673`, in the sea off the Isles of Scilly, which looks like a "United Kingdom" fallback point. One record (ID 38329, "North Side Import Dock, West India Docks") is in Chicago, at `-87.6334, 41.9003`.

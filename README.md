@@ -39,7 +39,7 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
 * Third party services
   * AddThis needs removing
   * Google Analytics may need updating
-  * Google Ads needs updating
+  * Google Ads removed pending discussion with the original project team (see [Google Ads](#google-ads)). The "Why are we using google ads?" section on `about/funding/` still mentions them
 
 ### Data issues to investigate
 
@@ -154,3 +154,33 @@ python scripts/geojson_to_tiles.py data/geojson static/vector
 ```
 
 The output goes to `static/vector/<layer>/`: an `index.js` listing the tiles, plus `14/<x>/<y>.js` tile files. Upload it to the static bucket next to `tms/`. The map reads them from `VECTOR_URL`. Set `VECTOR_SOURCE = 'wfs'` on a page to switch back to a live Geoserver.
+
+### Google Ads
+
+Google Ads were removed from every page, pending discussion with the original project team. Each page has a placeholder comment where the ad block used to be:
+
+```html
+<!-- Google Ads placeholder: ads removed pending discussion with the original project team. See README ("Google Ads") to restore. -->
+```
+
+To restore them, replace each placeholder with the original block below, after updating it to current AdSense code if needed. The link's `href` was relative to each page, e.g. `../../../../about/funding/index.html` on ward pages.
+
+```html
+<div id="google_ad"><!-- jasia 221112 google ads -->
+    <h3>Google Ads</h3>
+
+    <script type="text/javascript"><!--
+    google_ad_client = "ca-pub-1952517583355649";
+    /* BombSight2 */
+    google_ad_slot = "9519032897";
+    google_ad_width = 180;
+    google_ad_height = 150;
+    //-->
+    </script>
+    <script type="text/javascript"
+            src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+    </script>
+
+    <div><a href="about/funding/index.html" class="why_ad">Why is this site using Google ads?</a>   </div>
+</div><!-- end google_ads -->
+```

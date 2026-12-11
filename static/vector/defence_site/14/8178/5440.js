@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8178,5440,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3072,51.6155]},"properties":{"id":159,"defence_type":"Anti-tank","description":"1948 2 x anti-tank blocks in forecourt."}}]});

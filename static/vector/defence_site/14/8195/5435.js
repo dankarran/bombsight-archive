@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8195,5435,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.077,51.6786]},"properties":{"id":227,"defence_type":"Anti-tank","description":"____ Anti-tank ditch which survives as a depression in woodland."}}]});

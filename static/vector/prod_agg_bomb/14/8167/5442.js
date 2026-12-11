@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8167,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.5475,51.5878]},"properties":{"id":6808,"type":"XB","address":"Marsham Lane, South Bucks District, Buckinghamshire","address_road":"Marsham Lane"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8169,5447,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4848,51.5103]},"properties":{"id":439,"defence_type":"Anti-personnel","description":"1996/10/12 Concrete pillbox"}}]});

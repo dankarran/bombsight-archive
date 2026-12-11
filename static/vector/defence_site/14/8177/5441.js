@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8177,5441,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.318,51.6017]},"properties":{"id":355,"defence_type":"Anti-personnel","description":"1947 Strongpoint on roof of off-licence. Categorised 'B', 1946-1948."}}]});

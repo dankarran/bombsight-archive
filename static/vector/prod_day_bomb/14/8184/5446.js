@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8184,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1554,51.5225]},"properties":{"id":38758,"type":"IB","address":"Marylebone Road, Marylebone, City of Westminster, W1U 5LY, London","address_road":"Marylebone Road"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8195,5437,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0771,51.6489]},"properties":{"id":194,"defence_type":"Anti-tank","description":"1947 Anti-tank ditch. Infilled by Essex War Agricultural Executive Committee."}}]});

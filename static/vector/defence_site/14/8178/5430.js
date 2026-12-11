@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8178,5430,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3058,51.753]},"properties":{"id":573,"defence_type":"Anti-personnel","description":"1992/06/10 It is reliably reported that a pillbox stood at this location. It was demolished in 1972, and is now a flower bed."}}]});

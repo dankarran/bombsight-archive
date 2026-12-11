@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8197,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1115,51.4887]},"properties":{"id":38618,"type":"IB","address":"Openshaw Road, Abbey Wood, London Borough of Greenwich, SE18, London","address_road":"Openshaw Road"}}]});

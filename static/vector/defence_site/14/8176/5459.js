@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8176,5459,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3474,51.3445]},"properties":{"id":235,"defence_type":"Anti-tank","description":"1947 Anti-tank ditch."}}]});

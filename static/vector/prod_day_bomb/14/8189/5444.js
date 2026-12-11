@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8189,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0466,51.553]},"properties":{"id":38495,"type":"XB","address":"Glenarm Road, Homerton, London Borough of Hackney, E5 0LH, London","address_road":"Glenarm Road"}}]});

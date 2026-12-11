@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8173,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4138,51.5623]},"properties":{"id":690,"defence_type":"Anti-personnel","description":"1947 Pillbox ('B/N') on land. Public house wall stated as 'reinstated'. Categorised 'A', 1946-1948."}}]});

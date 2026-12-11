@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8196,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0925,51.4929]},"properties":{"id":36285,"type":"XB","address":"Boughton Road, Plumstead, London Borough of Greenwich, SE18, London","address_road":"Boughton Road"}}]});

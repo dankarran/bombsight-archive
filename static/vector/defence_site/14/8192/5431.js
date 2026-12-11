@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8192,5431,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0013,51.7339]},"properties":{"id":320,"defence_type":"Anti-tank","description":"1951 Anti-tank cubes. Categorised 'C' for removal, 1951."}}]});

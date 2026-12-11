@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8191,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0131,51.7026]},"properties":{"id":730,"defence_type":"Anti-personnel","description":"1947 Defence wiring."}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8186,5467,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1259,51.2426]},"properties":{"id":7641,"type":"XB","address":"Church Hill, Tandridge, Surrey","address_road":"Church Hill"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8184,5464,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1551,51.2814]},"properties":{"id":7964,"type":"XB","address":"London Road North, Reigate and Banstead, Surrey","address_road":"London Road North"}}]});

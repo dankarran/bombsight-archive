@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8205,5456,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.3001,51.3882]},"properties":{"id":34721,"type":"XB","address":"Castle Hill, Fawkham CP, Sevenoaks, Kent","address_road":"Castle Hill"}}]});

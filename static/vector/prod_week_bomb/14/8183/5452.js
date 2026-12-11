@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8183,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1906,51.4408]},"properties":{"id":36838,"type":"OIL","address":"Haslemere Avenue, London Borough of Merton, SW18 4, London","address_road":"Haslemere Avenue"}}]});

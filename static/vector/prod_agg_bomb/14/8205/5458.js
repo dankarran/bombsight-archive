@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8205,5458,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.2921,51.371]},"properties":{"id":34848,"type":"XB","address":"Manor Lane, Fawkham CP, Sevenoaks, Kent","address_road":"Manor Lane"}}]});

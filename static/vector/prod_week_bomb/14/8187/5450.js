@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8187,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0882,51.4779]},"properties":{"id":36316,"type":"XB","address":"Bantry Street, Camberwell, London Borough of Southwark, SE5, London","address_road":"Bantry Street"}}]});

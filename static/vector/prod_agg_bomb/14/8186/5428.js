@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8186,5428,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1124,51.7778]},"properties":{"id":35792,"type":"XB","address":"Lower Hatfield Road, Horn's Mill, Hertfordshire","address_road":"Lower Hatfield Road"}}]});

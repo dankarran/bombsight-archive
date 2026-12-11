@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8187,5466,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0977,51.2606]},"properties":{"id":7355,"type":"XB","address":"Tandridge, Surrey"}}]});

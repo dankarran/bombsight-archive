@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8194,5431,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0608,51.7361]},"properties":{"id":32989,"type":"XB","address":"Three Forests Way, Epping Forest, Essex","address_road":"Three Forests Way"}}]});

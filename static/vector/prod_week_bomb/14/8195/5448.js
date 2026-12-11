@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8195,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0661,51.4997]},"properties":{"id":36275,"type":"XB","address":"Albert Road, North Woolwich, London Borough of Newham, SE18, London","address_road":"Albert Road"}}]});

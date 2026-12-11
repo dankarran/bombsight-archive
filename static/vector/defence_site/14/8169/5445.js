@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8169,5445,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4874,51.5384]},"properties":{"id":353,"defence_type":"Anti-personnel","description":"1997/01 This 'pillbox' is really part of a fortified building. It is not known if the upper floor was also fortified."}}]});

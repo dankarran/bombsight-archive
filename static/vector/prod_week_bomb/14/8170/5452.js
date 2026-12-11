@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8170,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4632,51.4415]},"properties":{"id":36107,"type":"OIL","address":"Desford Way, Spelthorne, Surrey","address_road":"Desford Way"}}]});

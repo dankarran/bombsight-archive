@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8185,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1511,51.7121]},"properties":{"id":35911,"type":"XB","address":"Vineyards Road, Hertfordshire","address_road":"Vineyards Road"}}]});

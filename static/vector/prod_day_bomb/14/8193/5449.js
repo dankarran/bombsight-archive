@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8193,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0426,51.4942]},"properties":{"id":38123,"type":"IB","address":"Bowater Road, Charlton, London Borough of Greenwich, SE18, London","address_road":"Bowater Road"}}]});

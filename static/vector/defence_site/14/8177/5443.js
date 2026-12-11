@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8177,5443,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3088,51.5715]},"properties":{"id":530,"defence_type":"Anti-personnel","description":"1995/07/20 Pillbox demolished 1964-65"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8196,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0882,51.4766]},"properties":{"id":36286,"type":"XB","address":"Alabama Street, Plumstead, London Borough of Greenwich, SE18, London","address_road":"Alabama Street"}}]});

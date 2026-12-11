@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8173,5437,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3957,51.6455]},"properties":{"id":517,"defence_type":"Anti-personnel","description":"____ Purpose-built brick and concrete pillbox now DESTROYED."}}]});

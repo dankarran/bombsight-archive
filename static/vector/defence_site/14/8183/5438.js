@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8183,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1761,51.6328]},"properties":{"id":7,"defence_type":"Ancillary Site","description":"1947 Defence site [no specification]. Categorised 'C' for removal."}}]});

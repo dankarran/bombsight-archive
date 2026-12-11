@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8172,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4394,51.5902]},"properties":{"id":36121,"type":"XB","address":"Duck's Hill Road, Northwood, London Borough of Hillingdon, London","address_road":"Duck's Hill Road"}}]});

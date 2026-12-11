@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8179,5445,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2767,51.5426]},"properties":{"id":608,"defence_type":"Anti-personnel","description":"1996/03/15 Pillbox adjacent to railway track and bridge crossing A406(T)."}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8184,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1692,51.7108]},"properties":{"id":35910,"type":"XB","address":"Well Road, Hertfordshire","address_road":"Well Road"}}]});

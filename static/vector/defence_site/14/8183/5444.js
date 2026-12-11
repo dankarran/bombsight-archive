@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8183,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1922,51.562]},"properties":{"id":741,"defence_type":"Anti-personnel","description":"1947 Weapon pit in garden at rear."}}]});

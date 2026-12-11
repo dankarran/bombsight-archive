@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8177,5434,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3178,51.6993]},"properties":{"id":35972,"type":"XB","address":"Houndswood Gate, Napsbury, St Albans, Hertfordshire","address_road":"Houndswood Gate"}}]});

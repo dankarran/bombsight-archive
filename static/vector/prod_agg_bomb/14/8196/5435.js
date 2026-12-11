@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8196,5435,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0973,51.6806]},"properties":{"id":23128,"type":"XB","address":"Little Gregories Lane, Epping Forest, Essex","address_road":"Little Gregories Lane"}}]});

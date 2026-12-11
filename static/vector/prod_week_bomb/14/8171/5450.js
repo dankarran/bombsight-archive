@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8171,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4482,51.4733]},"properties":{"id":36071,"type":"XB","address":"Northern Perimeter Road, Harmondsworth, London Borough of Hillingdon, UB7 0JE, London","address_road":"Northern Perimeter Road"}}]});

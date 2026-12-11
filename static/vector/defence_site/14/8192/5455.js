@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8192,5455,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0144,51.4072]},"properties":{"id":20,"defence_type":"Ancillary Site","description":"1999 This was an outdoors drill area used as the HQ of the 51st Kent (Bromley) Btn. Home Guard. The site was bomb damaged in 1941."}}]});

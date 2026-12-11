@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8188,5431,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0663,51.7304]},"properties":{"id":32999,"type":"PMINE","address":"Beaumont Road, Cheshunt, Hertfordshire","address_road":"Beaumont Road"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8186,5430,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1138,51.7434]},"properties":{"id":35832,"type":"XB","address":"White Stubbs Lane, Horn's Mill, Hertfordshire","address_road":"White Stubbs Lane"}}]});

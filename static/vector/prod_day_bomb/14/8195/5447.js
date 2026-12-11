@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8195,5447,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0716,51.5089]},"properties":{"id":38702,"type":"UNKNOWN","address":"Atlantis Avenue, Beckton, London Borough of Newham, E16 2GA, London","address_road":"Atlantis Avenue"}}]});

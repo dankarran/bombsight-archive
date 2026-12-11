@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8176,5463,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3378,51.2913]},"properties":{"id":31,"defence_type":"Ancillary Site","description":"1940 Leatherhead - Category 'B' nodal point."}}]});

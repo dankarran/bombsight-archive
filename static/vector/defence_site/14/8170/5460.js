@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8170,5460,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4797,51.3382]},"properties":{"id":29,"defence_type":"Ancillary Site","description":"1940 Byfleet - Category 'B' nodal point."}}]});

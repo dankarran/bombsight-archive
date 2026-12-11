@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8185,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1533,51.4968]},"properties":{"id":38483,"type":"IB","address":"Lowndes Place, Knightsbridge, City of Westminster, SW1X 8HU, London","address_road":"Lowndes Place"}}]});

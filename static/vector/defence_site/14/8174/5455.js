@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8174,5455,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3911,51.4063]},"properties":{"id":307,"defence_type":"Anti-tank","description":"1991 Anti-tank cubes and hairpin rail near bank surrounding reservoirs and the River Thames."}}]});

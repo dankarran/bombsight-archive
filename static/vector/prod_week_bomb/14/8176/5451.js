@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8176,5451,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3475,51.4545]},"properties":{"id":36084,"type":"OIL","address":"Duke of Cambridge Close, Whitton, London Borough of Richmond upon Thames, TW2 7SX, London","address_road":"Duke of Cambridge Close"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8193,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.031,51.5024]},"properties":{"id":38159,"type":"IB","address":"North Woolwich Road, Silvertown, London Borough of Newham, E16 2, London","address_road":"North Woolwich Road"}}]});

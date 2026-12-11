@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8191,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0211,51.4937]},"properties":{"id":36248,"type":"XB","address":"Millwall, London Borough of Tower Hamlets, E14 3SF, London"}}]});

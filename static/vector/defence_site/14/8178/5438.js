@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8178,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.305,51.6371]},"properties":{"id":744,"defence_type":"Anti-personnel","description":"1947 Weapon pit. Cassini grid ref: 619137. Categorised 'C' for infill."}}]});

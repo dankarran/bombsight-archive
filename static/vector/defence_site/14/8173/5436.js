@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8173,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4008,51.6645]},"properties":{"id":717,"defence_type":"Anti-personnel","description":"1949 Pillbox. Categorised 'C' for removal."}}]});

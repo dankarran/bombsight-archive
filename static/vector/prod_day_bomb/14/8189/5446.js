@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8189,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0491,51.5251]},"properties":{"id":38478,"type":"IB","address":"Globe Road, Bethnal Green, London Borough of Tower Hamlets, E2 0PG, London","address_road":"Globe Road"}}]});

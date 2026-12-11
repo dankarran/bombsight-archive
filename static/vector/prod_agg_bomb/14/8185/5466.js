@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8185,5466,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1411,51.2536]},"properties":{"id":7625,"type":"XB","address":"Nutfield Marsh Road, Tandridge, Surrey","address_road":"Nutfield Marsh Road"}}]});

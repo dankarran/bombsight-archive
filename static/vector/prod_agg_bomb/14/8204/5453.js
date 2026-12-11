@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8204,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.2637,51.4315]},"properties":{"id":34465,"type":"XB","address":"Darenth Wood Road, Darenth CP, Dartford, DA2 8DA, Kent","address_road":"Darenth Wood Road"}}]});

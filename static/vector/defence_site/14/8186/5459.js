@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8186,5459,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1203,51.3501]},"properties":{"id":534,"defence_type":"Anti-personnel","description":"____ Pillbox; part of Croydon airfield defences (DEMOLISHED)."}}]});

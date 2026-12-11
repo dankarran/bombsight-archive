@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8166,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.563,51.4292]},"properties":{"id":30,"defence_type":"Ancillary Site","description":"1940 Egham - Category 'B' nodal point."}}]});

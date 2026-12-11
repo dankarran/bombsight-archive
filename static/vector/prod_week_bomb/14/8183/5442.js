@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8183,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1911,51.5871]},"properties":{"id":37677,"type":"XB","address":"Falloden Way, Temple Fortune, London Borough of Barnet, NW11, London","address_road":"Falloden Way"}}]});

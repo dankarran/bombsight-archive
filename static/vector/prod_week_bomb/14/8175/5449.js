@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8175,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3689,51.4934]},"properties":{"id":36060,"type":"XB","address":"Tentelow Lane, London Borough of Ealing, W13, London","address_road":"Tentelow Lane"}}]});

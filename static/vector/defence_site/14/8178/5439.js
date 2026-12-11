@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8178,5439,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2997,51.6217]},"properties":{"id":24,"defence_type":"Ancillary Site","description":"1948 2 x ammunition store houses [possibly Home Guard stores] on vacant building land [that was]. Categorised 'A' for removal."}}]});

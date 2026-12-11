@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8181,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2273,51.4976]},"properties":{"id":38762,"type":"IB","address":"Hammersmith Grove, Shepherd's Bush, London Borough of Hammersmith and Fulham, W6 0PG, London","address_road":"Hammersmith Grove"}}]});

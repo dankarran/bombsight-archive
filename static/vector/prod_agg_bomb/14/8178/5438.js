@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8178,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3039,51.6364]},"properties":{"id":24467,"type":"XB","address":"A41, E20, Hertfordshire","address_road":"A41"}}]});

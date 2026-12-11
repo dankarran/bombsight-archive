@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8180,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2455,51.4539]},"properties":{"id":38600,"type":"IB","address":"Highcliffe Drive, Roehampton, London Borough of Wandsworth, SW13, London","address_road":"Highcliffe Drive"}}]});

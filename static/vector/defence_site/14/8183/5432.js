@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8183,5432,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1779,51.7266]},"properties":{"id":740,"defence_type":"Anti-personnel","description":"1991/07/01 Good example of spigot mortar base. Appears complete and undamaged despite some recent [1991] disturbance of surrounding ground."}}]});

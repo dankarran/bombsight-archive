@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8195,5445,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0687,51.5438]},"properties":{"id":56,"defence_type":"Anti-tank","description":"____ 5 approx. anti-tank blocks at Barking Creek [seen by recorder from passing train]."}}]});

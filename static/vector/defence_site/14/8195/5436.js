@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8195,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0804,51.6641]},"properties":{"id":251,"defence_type":"Anti-tank","description":"1947 6 x bent iron rails in front garden. Categorised 'B', 1946-1948."}}]});

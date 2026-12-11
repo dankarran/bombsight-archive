@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8179,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2848,51.6341]},"properties":{"id":752,"defence_type":"Anti-aircraft","description":"1947 Anti-landing trenches. Categorised 'B', 1946-1948, and infilled."}}]});

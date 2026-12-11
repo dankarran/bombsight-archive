@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8170,5460,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4788,51.3387]},"properties":{"id":6280,"type":"XB","address":"Stream Close, Byfleet CP, Woking, KT14, Surrey","address_road":"Stream Close"}}]});

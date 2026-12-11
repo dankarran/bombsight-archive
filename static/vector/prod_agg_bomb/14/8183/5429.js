@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8183,5429,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1906,51.7566]},"properties":{"id":35831,"type":"XB","address":"Old Hatfield, Hertfordshire"}}]});

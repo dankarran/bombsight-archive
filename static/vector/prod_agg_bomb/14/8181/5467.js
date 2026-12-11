@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8181,5467,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2286,51.2467]},"properties":{"id":8012,"type":"XB","address":"Cliftons Lane, Woodhatch, Reigate and Banstead, Surrey","address_road":"Cliftons Lane"}}]});

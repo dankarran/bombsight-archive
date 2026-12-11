@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8195,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0853,51.5605]},"properties":{"id":37168,"type":"XB","address":"St. Marys Road, Seven Kings, London Borough of Redbridge, IG11, London","address_road":"St. Marys Road"}}]});

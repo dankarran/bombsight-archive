@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8187,5457,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1019,51.3777]},"properties":{"id":21,"defence_type":"Ancillary Site","description":"____ Drill hall which was the headquarters of 'Z' Sector, Home Guard. This building was destroyed by enemy bombing. One person was killed."}}]});

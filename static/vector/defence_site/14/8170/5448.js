@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8170,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4687,51.4954]},"properties":{"id":682,"defence_type":"Anti-personnel","description":"____ Possible pillbox. [site and NGR confirmed from AP and OS map]."}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8171,5440,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4458,51.6165]},"properties":{"id":4678,"type":"XB","address":"Rickmansworth Road, Northwood, London Borough of Hillingdon, London","address_road":"Rickmansworth Road"}}]});

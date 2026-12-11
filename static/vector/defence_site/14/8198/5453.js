@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8198,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1525,51.4398]},"properties":{"id":732,"defence_type":"Anti-personnel","description":"1947 Sandbagged emplacement and barbed wire. Categorised 'B' for removal."}}]});

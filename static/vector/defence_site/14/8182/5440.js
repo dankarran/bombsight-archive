@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8182,5440,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2196,51.6167]},"properties":{"id":743,"defence_type":"Anti-personnel","description":"1947 Weapon pits. Categorised 'C' for infill."}}]});

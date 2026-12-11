@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8181,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2274,51.4255]},"properties":{"id":36882,"type":"XB","address":"The Causeway, Wimbledon Village, London Borough of Merton, SW19, London","address_road":"The Causeway"}}]});

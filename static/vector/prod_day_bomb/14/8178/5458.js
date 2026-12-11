@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8178,5458,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2998,51.3668]},"properties":{"id":38385,"type":"IB","address":"Coutts Avenue, Hook, Royal Borough of Kingston upon Thames, London","address_road":"Coutts Avenue"}}]});

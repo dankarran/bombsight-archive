@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8194,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0503,51.6597]},"properties":{"id":23381,"type":"XB","address":"Epping New Road, Buckhurst Hill, Epping Forest, Essex","address_road":"Epping New Road"}}]});

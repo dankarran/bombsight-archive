@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8196,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.093,51.7088]},"properties":{"id":33106,"type":"XB","address":"Bury Lane, Epping Forest, Essex","address_road":"Bury Lane"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8174,5435,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3806,51.6761]},"properties":{"id":4868,"type":"XB","address":"Douglas Avenue, Watford Heath, Hertfordshire","address_road":"Douglas Avenue"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8185,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.133,51.5316]},"properties":{"id":38775,"type":"IB","address":"Aldenham Street, Somers Town, London Borough of Camden, NW1 1SR, London","address_road":"Aldenham Street"}}]});

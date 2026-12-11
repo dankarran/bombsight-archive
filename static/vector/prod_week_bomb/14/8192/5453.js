@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8192,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0101,51.4273]},"properties":{"id":36414,"type":"OIL","address":"Merlinmead, Downham, London Borough of Lewisham, SE12, London","address_road":"Merlinmead"}}]});

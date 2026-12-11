@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8204,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.2699,51.4892]},"properties":{"id":33291,"type":"XB","address":"West Thurrock Arterial Way, West Thurrock, RM16, Thurrock","address_road":"West Thurrock Arterial Way"}}]});

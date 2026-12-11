@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8187,5455,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1034,51.3998]},"properties":{"id":366,"defence_type":"Anti-personnel","description":"1947 Two rooms on ground floor converted into strongpoints (pillbox). Categorised 'A', 1946-1948."}}]});

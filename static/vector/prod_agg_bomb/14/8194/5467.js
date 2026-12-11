@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8194,5467,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0658,51.2431]},"properties":{"id":7363,"type":"XB","address":"Greensand Way, Westerham CP, Sevenoaks, TN16, Kent","address_road":"Greensand Way"}}]});

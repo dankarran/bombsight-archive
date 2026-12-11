@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8170,5457,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4649,51.3824]},"properties":{"id":6115,"type":"XB","address":"Reed Place, Spelthorne, KT13, Surrey","address_road":"Reed Place"}}]});

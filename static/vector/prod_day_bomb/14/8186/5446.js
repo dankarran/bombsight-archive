@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8186,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.122,51.5305]},"properties":{"id":38720,"type":"IB","address":"Gray's Inn Road, Somers Town, London Borough of Camden, WC1X 8PX, London","address_road":"Gray's Inn Road"}}]});

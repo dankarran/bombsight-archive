@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8177,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3163,51.4963]},"properties":{"id":36433,"type":"XB","address":"Boston Manor Road, Hanwell, London Borough of Ealing, W13 9XU, London","address_road":"Boston Manor Road"}}]});

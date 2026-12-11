@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8184,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1643,51.4418]},"properties":{"id":36841,"type":"XB","address":"St. James's Drive, Balham, London Borough of Wandsworth, SW17, London","address_road":"St. James's Drive"}}]});

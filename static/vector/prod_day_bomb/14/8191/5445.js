@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8191,5445,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0057,51.5374]},"properties":{"id":38752,"type":"IB","address":"Carpenters Road, Stratford, London Borough of Newham, E15 2HZ, London","address_road":"Carpenters Road"}}]});

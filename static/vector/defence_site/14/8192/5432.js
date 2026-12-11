@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8192,5432,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0121,51.7163]},"properties":{"id":651,"defence_type":"Anti-personnel","description":"1987/01 Pillbox, brick-shuttered - faces N. In middle of field with earth on roof."}}]});

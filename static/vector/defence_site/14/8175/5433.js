@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8175,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3633,51.7017]},"properties":{"id":248,"defence_type":"Anti-tank","description":"2001 Anti-tank 'tumblers' [?]."}}]});

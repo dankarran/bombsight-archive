@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8167,5443,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.5355,51.5651]},"properties":{"id":6282,"type":"XB","address":"London Orbital Motorway, South Bucks District, Buckinghamshire","address_road":"London Orbital Motorway"}}]});

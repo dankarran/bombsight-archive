@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8167,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.5464,51.6324]},"properties":{"id":4812,"type":"XB","address":"Gorelands Lane, Chiltern, Buckinghamshire","address_road":"Gorelands Lane"}}]});

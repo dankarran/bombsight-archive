@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8175,5460,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3517,51.3437]},"properties":{"id":645,"defence_type":"Anti-personnel","description":"1992/03/28 Hexagonal pillbox."}}]});

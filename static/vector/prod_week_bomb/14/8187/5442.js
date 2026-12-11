@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8187,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0926,51.5884]},"properties":{"id":36918,"type":"XB","address":"Belmont Road, West Green, London Borough of Haringey, N17, London","address_road":"Belmont Road"}}]});

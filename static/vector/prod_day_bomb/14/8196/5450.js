@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8196,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1015,51.4783]},"properties":{"id":38095,"type":"IB","address":"Southland Road, Abbey Wood, London Borough of Greenwich, SE18, London","address_road":"Southland Road"}}]});

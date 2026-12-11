@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8187,5443,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1052,51.5748]},"properties":{"id":284,"defence_type":"Anti-tank","description":"1997/04/10 5 anti tank blocks. They have a pyramid shape of concrete on top. 2000/06 4 x anti-tank cubes."}}]});

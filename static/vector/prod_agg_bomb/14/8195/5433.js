@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8195,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0847,51.7]},"properties":{"id":33256,"type":"XB","address":"London Orbital Motorway, Epping Forest, Essex","address_road":"London Orbital Motorway"}}]});

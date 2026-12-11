@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8182,5432,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2054,51.7237]},"properties":{"id":259,"defence_type":"Anti-tank","description":"____ 10 anti-tank cones."}}]});

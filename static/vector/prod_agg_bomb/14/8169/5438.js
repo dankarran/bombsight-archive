@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8169,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4935,51.6435]},"properties":{"id":4803,"type":"XB","address":"Berry Lane, Berry Lane Estate, Hertfordshire","address_road":"Berry Lane"}}]});

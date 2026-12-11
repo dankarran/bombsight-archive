@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8179,5429,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2839,51.7547]},"properties":{"id":35819,"type":"XB","address":"East Drive, Jersey Farm, St Albans, Hertfordshire","address_road":"East Drive"}}]});

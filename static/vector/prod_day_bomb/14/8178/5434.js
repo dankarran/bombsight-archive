@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8178,5434,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2903,51.6942]},"properties":{"id":38670,"type":"IB","address":"Greenwood Gardens, Napsbury, E20, Hertfordshire","address_road":"Greenwood Gardens"}}]});

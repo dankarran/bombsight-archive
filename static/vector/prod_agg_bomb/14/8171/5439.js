@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8171,5439,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4479,51.6283]},"properties":{"id":4813,"type":"XB","address":"Temple Gardens, Croxley Green, Hertfordshire","address_road":"Temple Gardens"}}]});

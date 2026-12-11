@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8175,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3726,51.4531]},"properties":{"id":36078,"type":"XB","address":"Mallard Close, Whitton, London Borough of Richmond upon Thames, London","address_road":"Mallard Close"}}]});

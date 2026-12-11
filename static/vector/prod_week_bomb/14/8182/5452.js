@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8182,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2089,51.4504]},"properties":{"id":36837,"type":"XB","address":"Sutherland Grove, Southfields, London Borough of Wandsworth, SW15 2UE, London","address_road":"Sutherland Grove"}}]});

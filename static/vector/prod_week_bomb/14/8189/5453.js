@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8189,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0512,51.4372]},"properties":{"id":36392,"type":"XB","address":"Perry Vale, Sydenham, London Borough of Lewisham, SE23 2UD, London","address_road":"Perry Vale"}}]});

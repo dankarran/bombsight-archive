@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8185,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1366,51.4264]},"properties":{"id":36894,"type":"XB","address":"Mitcham Lane, Streatham, London Borough of Lambeth, SW16 6HP, London","address_road":"Mitcham Lane"}}]});

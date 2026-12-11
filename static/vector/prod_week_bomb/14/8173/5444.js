@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8173,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3956,51.5568]},"properties":{"id":36139,"type":"XB","address":"Victoria Road, London Borough of Hillingdon, London","address_road":"Victoria Road"}}]});

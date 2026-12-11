@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8175,5447,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3655,51.51]},"properties":{"id":36062,"type":"XB","address":"Argyll Avenue, Greenford, London Borough of Ealing, W13, London","address_road":"Argyll Avenue"}}]});

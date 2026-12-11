@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8176,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3506,51.6639]},"properties":{"id":4795,"type":"XB","address":"Summerhouse Lane, Bushey, Hertfordshire","address_road":"Summerhouse Lane"}}]});

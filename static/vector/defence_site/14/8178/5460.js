@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8178,5460,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2905,51.3376]},"properties":{"id":328,"defence_type":"Anti-tank","description":"2001/05 10+ anti-tank 'pimples' in light woodland."}}]});

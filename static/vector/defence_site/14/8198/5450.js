@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8198,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1507,51.4725]},"properties":{"id":1,"defence_type":"Ancillary Site","description":"1947 Defence work (unspecified). Categorised 'C', 1946-1948."}}]});

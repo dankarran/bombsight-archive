@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8188,5455,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0722,51.4007]},"properties":{"id":707,"defence_type":"Anti-personnel","description":"1947 Pillbox ('B/H') and 'platform'."}}]});

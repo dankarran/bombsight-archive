@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8177,5461,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3189,51.3185]},"properties":{"id":7623,"type":"XB","address":"Ashtead Woods Road, Ashtead, Mole Valley, Surrey","address_road":"Ashtead Woods Road"}}]});

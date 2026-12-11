@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8175,5443,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3666,51.5767]},"properties":{"id":36128,"type":"XB","address":"Elm Grove, Rayners Lane, London Borough of Harrow, HA5 5ET, London","address_road":"Elm Grove"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8175,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3644,51.5024]},"properties":{"id":38294,"type":"IB","address":"Cayley Road, Hanwell, London Borough of Ealing, W13, London","address_road":"Cayley Road"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8172,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4264,51.6716]},"properties":{"id":529,"defence_type":"Anti-personnel","description":"1996/03/15 Pillbox, no specification - destroyed."}}]});

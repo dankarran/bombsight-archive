@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8172,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4205,51.4499]},"properties":{"id":36102,"type":"XB","address":"Bedfont Lane, Cranford, London Borough of Hounslow, TW16, London","address_road":"Bedfont Lane"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8190,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0406,51.5561]},"properties":{"id":38433,"type":"IB","address":"Pedro Street, Homerton, London Borough of Hackney, E5 0LS, London","address_road":"Pedro Street"}}]});

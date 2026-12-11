@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8170,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4662,51.6363]},"properties":{"id":38030,"type":"IB","address":"Skidmore Way, The Cedars Estate, WD3 1DE, Hertfordshire","address_road":"Skidmore Way"}}]});

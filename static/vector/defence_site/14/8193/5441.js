@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8193,5441,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0316,51.5946]},"properties":{"id":107,"defence_type":"Anti-tank","description":"1947 8 x anti-tank blocks in back garden and side entrance."}}]});

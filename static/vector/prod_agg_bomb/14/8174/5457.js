@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8174,5457,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3748,51.3726]},"properties":{"id":6139,"type":"XB","address":"Winchester Close, Halfway, Elmbridge, KT10, Surrey","address_road":"Winchester Close"}}]});

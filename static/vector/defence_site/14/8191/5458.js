@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8191,5458,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0084,51.3706]},"properties":{"id":332,"defence_type":"Anti-tank","description":"1946 Roadblock. Destroyed 1946."}}]});

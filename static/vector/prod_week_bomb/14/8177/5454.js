@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8177,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3103,51.4254]},"properties":{"id":36871,"type":"XB","address":"Melbourne Road, Ham, London Borough of Richmond upon Thames, TW10, London","address_road":"Melbourne Road"}}]});

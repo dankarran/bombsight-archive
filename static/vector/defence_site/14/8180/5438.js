@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8180,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2541,51.6435]},"properties":{"id":731,"defence_type":"Anti-personnel","description":"1949 Barbed wire. Cassini ref. 654144,"}}]});

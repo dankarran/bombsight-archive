@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8173,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4072,51.4879]},"properties":{"id":36057,"type":"XB","address":"The Parkway, Cranford, London Borough of Hounslow, London","address_road":"The Parkway"}}]});

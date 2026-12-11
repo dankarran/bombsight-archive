@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8171,5438,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4544,51.6324]},"properties":{"id":4809,"type":"XB","address":"Moor Lane, Croxley Green, Hertfordshire","address_road":"Moor Lane"}}]});

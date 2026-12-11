@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8168,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.515,51.4805]},"properties":{"id":36075,"type":"XB","address":"Bath Road, Slough","address_road":"Bath Road"}}]});

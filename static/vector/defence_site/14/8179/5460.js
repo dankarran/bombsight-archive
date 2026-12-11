@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8179,5460,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2771,51.3341]},"properties":{"id":148,"defence_type":"Anti-tank","description":"1949 2 x half concrete blocks, one erected on right side and other on left side of house on cement paths. Categorised as 'B' for removal."}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8173,5451,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4014,51.459]},"properties":{"id":331,"defence_type":"Anti-tank","description":"1946 Road barriers at Baber Bridge, forming a 'strongpoint'. Destroyed 1946."}}]});

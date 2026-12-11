@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8189,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0506,51.426]},"properties":{"id":38177,"type":"XB","address":"Sydenham Road, Sydenham, London Borough of Lewisham, SE26, London","address_road":"Sydenham Road"}}]});

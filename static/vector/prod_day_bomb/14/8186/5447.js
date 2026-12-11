@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8186,5447,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1189,51.5105]},"properties":{"id":38730,"type":"IB","address":"Lancaster Place, Whitehall, City of Westminster, WC2, London","address_road":"Lancaster Place"}}]});

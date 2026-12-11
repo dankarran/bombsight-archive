@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8193,5458,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.027,51.3674]},"properties":{"id":747,"defence_type":"Anti-aircraft","description":"1997/04/22 Heavy AA gun battery site (4 x 4.5ins guns): nothing survives on common land"}}]});

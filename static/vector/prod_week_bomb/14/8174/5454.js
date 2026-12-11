@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8174,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3736,51.425]},"properties":{"id":36110,"type":"XB","address":"Daffodil Place, Hampton, London Borough of Richmond upon Thames, TW12 3LT, London","address_road":"Daffodil Place"}}]});

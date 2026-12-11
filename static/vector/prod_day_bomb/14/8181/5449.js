@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8181,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2298,51.4944]},"properties":{"id":38757,"type":"IB","address":"Leamore Street, Shepherd's Bush, London Borough of Hammersmith and Fulham, W6 0PG, London","address_road":"Leamore Street"}}]});

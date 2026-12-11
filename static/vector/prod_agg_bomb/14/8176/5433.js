@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8176,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3297,51.707]},"properties":{"id":35971,"type":"XB","address":"Old Parkbury Lane, Napsbury, St Albans, Hertfordshire","address_road":"Old Parkbury Lane"}}]});

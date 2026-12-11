@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8193,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0305,51.4456]},"properties":{"id":629,"defence_type":"Anti-personnel","description":"1992 Pillbox with permanent brick shuttering."}}]});

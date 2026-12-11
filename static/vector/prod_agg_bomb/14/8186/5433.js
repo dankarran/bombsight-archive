@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8186,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1287,51.71]},"properties":{"id":35912,"type":"XB","address":"Chain Walk, Hertfordshire","address_road":"Chain Walk"}}]});

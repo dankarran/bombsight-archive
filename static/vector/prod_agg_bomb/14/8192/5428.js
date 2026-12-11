@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8192,5428,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.007,51.7714]},"properties":{"id":32979,"type":"XB","address":"Rye Road, Broxbourne, EN11 0EH, Hertfordshire","address_road":"Rye Road"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8196,5441,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.097,51.5983]},"properties":{"id":36991,"type":"XB","address":"The Bungalows, Barkingside, London Borough of Redbridge, London","address_road":"The Bungalows"}}]});

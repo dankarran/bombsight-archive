@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8196,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0893,51.6649]},"properties":{"id":23341,"type":"XB","address":"Debden Lane, Epping Forest, Essex","address_road":"Debden Lane"}}]});

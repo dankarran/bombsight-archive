@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8190,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0295,51.5499]},"properties":{"id":37178,"type":"XB","address":"Lee Conservancy Road, Homerton, London Borough of Hackney, E9 5JH, London","address_road":"Lee Conservancy Road"}}]});

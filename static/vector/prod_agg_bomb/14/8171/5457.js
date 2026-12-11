@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8171,5457,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4607,51.3823]},"properties":{"id":6116,"type":"XB","address":"Abbey Road, Spelthorne, KT13, Surrey","address_road":"Abbey Road"}}]});

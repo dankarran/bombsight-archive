@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8175,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3668,51.4429]},"properties":{"id":365,"defence_type":"Anti-personnel","description":"1947 Fortification in back room (bedroom) of house. Categorised 'A', 1946-1948."}}]});

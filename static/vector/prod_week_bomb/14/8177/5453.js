@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8177,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3154,51.4328]},"properties":{"id":36865,"type":"XB","address":"Dukes Avenue, Ham, London Borough of Richmond upon Thames, TW10 7UE, London","address_road":"Dukes Avenue"}}]});

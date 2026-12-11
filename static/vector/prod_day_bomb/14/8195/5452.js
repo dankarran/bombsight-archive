@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8195,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0752,51.4518]},"properties":{"id":38141,"type":"IB","address":"Bexley Road, New Eltham, London Borough of Greenwich, SE18, London","address_road":"Bexley Road"}}]});

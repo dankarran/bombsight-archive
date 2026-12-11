@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8177,5430,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3239,51.7534]},"properties":{"id":35824,"type":"XB","address":"Clarence Road, Fleetville, St Albans, AL1 4JS, Hertfordshire","address_road":"Clarence Road"}}]});

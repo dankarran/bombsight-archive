@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8182,5428,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2025,51.7726]},"properties":{"id":35794,"type":"XB","address":"Bush Hall Lane, The Ryde, Hertfordshire","address_road":"Bush Hall Lane"}}]});

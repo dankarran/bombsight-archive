@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8200,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1971,51.5298]},"properties":{"id":15,"defence_type":"Ancillary Site","description":""}}]});

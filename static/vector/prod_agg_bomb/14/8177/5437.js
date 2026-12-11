@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8177,5437,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3288,51.6533]},"properties":{"id":24437,"type":"XB","address":"Elstree Aerodrome, Bushey, St Albans, E20, Hertfordshire","address_road":"Elstree Aerodrome"}}]});

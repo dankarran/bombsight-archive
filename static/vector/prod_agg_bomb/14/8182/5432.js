@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8182,5432,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2172,51.7183]},"properties":{"id":35847,"type":"XB","address":"Wise's Lane, Hilltop, Hertfordshire","address_road":"Wise's Lane"}}]});

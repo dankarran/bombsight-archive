@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8202,5450,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.2216,51.4782]},"properties":{"id":644,"defence_type":"Anti-personnel","description":"1977 Non-hexagonal pillbox."}}]});

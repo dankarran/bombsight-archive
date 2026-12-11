@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8177,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.322,51.5905]},"properties":{"id":64,"defence_type":"Anti-tank","description":"1947 Anti-tank block in garage entrance. Categorised 'B', 1946-1948."}}]});

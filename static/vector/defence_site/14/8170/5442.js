@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8170,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4832,51.5793]},"properties":{"id":560,"defence_type":"Anti-personnel","description":"1997/01 Probable site of pillbox now DESTROYED."}}]});

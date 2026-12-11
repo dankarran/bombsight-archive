@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8188,5451,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0687,51.4581]},"properties":{"id":36344,"type":"XB","address":"Hindmans Road, Camberwell, London Borough of Southwark, SE22 9EE, London","address_road":"Hindmans Road"}}]});

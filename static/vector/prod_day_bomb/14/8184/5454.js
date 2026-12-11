@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8184,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1666,51.421]},"properties":{"id":38610,"type":"IB","address":"Longley Road, London Borough of Wandsworth, SW17, London","address_road":"Longley Road"}}]});

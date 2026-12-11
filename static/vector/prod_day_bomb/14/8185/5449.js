@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8185,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1382,51.4943]},"properties":{"id":38562,"type":"IB","address":"Stillington Street, Pimlico, City of Westminster, SW1, London","address_road":"Stillington Street"}}]});

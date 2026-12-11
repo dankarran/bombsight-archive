@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8177,5463,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3243,51.298]},"properties":{"id":7876,"type":"XB","address":"Linden Pit Path, Ashtead, Mole Valley, KT22 8AY, Surrey","address_road":"Linden Pit Path"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8195,5467,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0737,51.2408]},"properties":{"id":7362,"type":"XB","address":"Froghole Lane, Westerham CP, Sevenoaks, TN8 6TD, Kent","address_road":"Froghole Lane"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8183,5430,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.193,51.7455]},"properties":{"id":35830,"type":"XB","address":"Wildhill Road, Old Hatfield, Hertfordshire","address_road":"Wildhill Road"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8195,5451,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0822,51.4581]},"properties":{"id":38422,"type":"UNKNOWN","address":"Braywood Road, Welling, London Borough of Bexley, SE18, London","address_road":"Braywood Road"}}]});

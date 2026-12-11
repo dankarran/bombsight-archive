@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8192,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0194,51.4908]},"properties":{"id":36264,"type":"XB","address":"Bugsby's Way, Charlton, London Borough of Greenwich, E16, London","address_road":"Bugsby's Way"}}]});

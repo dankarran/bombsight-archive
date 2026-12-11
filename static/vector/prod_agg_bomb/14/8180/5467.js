@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8180,5467,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2441,51.2457]},"properties":{"id":7640,"type":"XB","address":"Lawrence Lane, Mole Valley, Surrey","address_road":"Lawrence Lane"}}]});

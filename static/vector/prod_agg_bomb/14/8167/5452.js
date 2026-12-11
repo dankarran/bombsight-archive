@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8167,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.5385,51.4512]},"properties":{"id":5574,"type":"XB","address":"B376, Royal Borough of Windsor and Maidenhead","address_road":"B376"}}]});

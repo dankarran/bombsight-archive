@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8185,5448,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.153,51.499]},"properties":{"id":351,"defence_type":"Anti-personnel","description":"1996/11/01 Gun positions on four corners of government building."}}]});

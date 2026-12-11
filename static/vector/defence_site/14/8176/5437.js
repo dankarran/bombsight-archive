@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8176,5437,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3432,51.6583]},"properties":{"id":418,"defence_type":"Anti-personnel","description":"____ Brick-shuttered, probable type 22 pillbox. [Details taken from web site image]."}}]});

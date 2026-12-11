@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8175,5432,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3666,51.719]},"properties":{"id":569,"defence_type":"Anti-personnel","description":"1992/04/23 A polygonal concrete pillbox facing N, now DESTROYED."}}]});

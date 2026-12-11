@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8177,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3255,51.7075]},"properties":{"id":568,"defence_type":"Anti-personnel","description":"1992/04/23 A concrete pillbox DESTROYED facing NW. The site is now part of Ventura Park Industrial Estate."}}]});

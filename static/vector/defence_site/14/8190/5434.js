@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8190,5434,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0243,51.6974]},"properties":{"id":318,"defence_type":"Anti-tank","description":"2000 Anti-tank cubes near a military building that may be a searchlight tower [?]/"}}]});

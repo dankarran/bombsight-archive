@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8172,5444,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4207,51.5502]},"properties":{"id":6431,"type":"XB","address":"Western Avenue, Ruislip, London Borough of Hillingdon, London","address_road":"Western Avenue"}}]});

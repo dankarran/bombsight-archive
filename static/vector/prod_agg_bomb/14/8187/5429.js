@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8187,5429,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1062,51.7659]},"properties":{"id":32980,"type":"XB","address":"Bayford Lane, Horn's Mill, Hertfordshire","address_road":"Bayford Lane"}}]});

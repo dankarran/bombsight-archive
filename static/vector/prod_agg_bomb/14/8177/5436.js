@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8177,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3267,51.6643]},"properties":{"id":25134,"type":"XB","address":"Aldenham Road, Bushey, St Albans, E20, Hertfordshire","address_road":"Aldenham Road"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8193,5453,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0358,51.4329]},"properties":{"id":36413,"type":"XB","address":"Grove Park Road, London Borough of Bromley, SE12, London","address_road":"Grove Park Road"}}]});

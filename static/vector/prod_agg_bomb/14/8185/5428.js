@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8185,5428,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1395,51.7814]},"properties":{"id":35793,"type":"XB","address":"Letty Green, Sele Farm, Hertfordshire","address_road":"Letty Green"}}]});

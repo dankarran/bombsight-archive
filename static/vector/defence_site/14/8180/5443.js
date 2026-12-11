@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8180,5443,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2574,51.5654]},"properties":{"id":703,"defence_type":"Anti-personnel","description":"1947 Small pillboxes ('B/Ns') in front gardens."}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8202,5440,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.2412,51.6071]},"properties":{"id":35086,"type":"XB","address":"Bedale Road, Harold Wood, London Borough of Havering, London","address_road":"Bedale Road"}}]});

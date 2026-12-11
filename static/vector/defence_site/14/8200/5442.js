@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8200,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1923,51.5794]},"properties":{"id":25,"defence_type":"Ancillary Site","description":"1940 Romford - Eastern Command No.4 region, category 'A' nodal point."}}]});

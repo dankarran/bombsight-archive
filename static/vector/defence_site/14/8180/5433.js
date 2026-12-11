@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8180,5433,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2617,51.7093]},"properties":{"id":246,"defence_type":"Anti-tank","description":"1999/01/23 Pillbox [type unknown], now DESTROYED by building of the M25 motorway."}}]});

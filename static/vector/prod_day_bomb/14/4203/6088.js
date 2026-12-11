@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,4203,6088,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-87.6334,41.9003]},"properties":{"id":38329,"type":"IB","address":"West Oak Street, Chicago, 60610, Cook County","address_road":"West Oak Street"}}]});

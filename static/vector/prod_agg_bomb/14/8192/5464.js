@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8192,5464,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0042,51.2765]},"properties":{"id":7187,"type":"XB","address":"Pitchfont Lane, Hurst Green, Tandridge, TN16, Surrey","address_road":"Pitchfont Lane"}}]});

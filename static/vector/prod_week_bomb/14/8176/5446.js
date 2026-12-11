@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8176,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3328,51.5278]},"properties":{"id":37873,"type":"XB","address":"Ruislip Road East, Perivale, London Borough of Ealing, W13, London","address_road":"Ruislip Road East"}}]});

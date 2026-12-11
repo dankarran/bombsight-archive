@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8201,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.202,51.4455]},"properties":{"id":34305,"type":"XB","address":"Christchurch Road, Dartford, Kent","address_road":"Christchurch Road"}}]});

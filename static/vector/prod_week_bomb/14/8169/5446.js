@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8169,5446,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.4858,51.5308]},"properties":{"id":36175,"type":"XB","address":"Iver Lane, West Drayton, London Borough of Hillingdon, London","address_road":"Iver Lane"}}]});

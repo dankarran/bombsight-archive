@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8176,5431,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3301,51.7292]},"properties":{"id":35833,"type":"XB","address":"North Orbital Road, Sopwell, St Albans, Hertfordshire","address_road":"North Orbital Road"}}]});

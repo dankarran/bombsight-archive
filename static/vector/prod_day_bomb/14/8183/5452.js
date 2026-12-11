@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8183,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1886,51.4406]},"properties":{"id":38543,"type":"IB","address":"Summerley Street, Southfields, London Borough of Wandsworth, SW18 4SR, London","address_road":"Summerley Street"}}]});

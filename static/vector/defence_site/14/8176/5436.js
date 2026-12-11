@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8176,5436,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3492,51.6631]},"properties":{"id":394,"defence_type":"Anti-personnel","description":"____ Type 22 pillbox."}}]});

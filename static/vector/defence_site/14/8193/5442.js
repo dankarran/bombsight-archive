@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8193,5442,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0421,51.5778]},"properties":{"id":606,"defence_type":"Anti-personnel","description":"1995/07/20 Simple brick built pillbox (Flettons) with concrete slab roof. Near the Eastern Avenue and the River Roding"}}]});

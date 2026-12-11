@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8184,5432,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1711,51.719]},"properties":{"id":35846,"type":"XB","address":"Lysley Place, Hertfordshire","address_road":"Lysley Place"}}]});

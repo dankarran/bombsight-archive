@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8193,5445,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0228,51.5361]},"properties":{"id":37292,"type":"XB","address":"Cecil Road, Plaistow, London Borough of Newham, E13, London","address_road":"Cecil Road"}}]});

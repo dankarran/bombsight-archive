@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8180,5428,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2439,51.7814]},"properties":{"id":35795,"type":"XB","address":"Coopers Green Lane, Hatfield Garden Village, Hertfordshire","address_road":"Coopers Green Lane"}}]});

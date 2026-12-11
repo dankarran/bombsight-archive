@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8181,5429,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2283,51.7676]},"properties":{"id":35798,"type":"XB","address":"Crawford Road, Birchwood, AL10 0PE, Hertfordshire","address_road":"Crawford Road"}}]});

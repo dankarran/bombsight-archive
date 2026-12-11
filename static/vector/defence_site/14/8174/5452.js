@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8174,5452,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3945,51.4428]},"properties":{"id":4,"defence_type":"Ancillary Site","description":"1947 Defence site [unspecified] involving restoration of garden fence. Categorised 'C'."}}]});

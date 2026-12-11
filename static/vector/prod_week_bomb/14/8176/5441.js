@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8176,5441,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.3384,51.6038]},"properties":{"id":36124,"type":"XB","address":"College Avenue, Harrow Weald, London Borough of Harrow, London","address_road":"College Avenue"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8200,5451,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1837,51.4608]},"properties":{"id":679,"defence_type":"Anti-personnel","description":"1997/07/16 Brick-shuttered pillbox (one of two) adjacent to heavy anti-aircraft battery site."}}]});

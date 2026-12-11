@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_day_bomb",14,8187,5443,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0917,51.5744]},"properties":{"id":38763,"type":"IB","address":"Eade Road, Harringay, London Borough of Haringey, N15 6RA, London","address_road":"Eade Road"}}]});

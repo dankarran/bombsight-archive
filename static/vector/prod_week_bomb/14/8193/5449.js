@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_week_bomb",14,8193,5449,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.0264,51.4827]},"properties":{"id":36304,"type":"XB","address":"Wyndcliff Road, Charlton, London Borough of Greenwich, SE10, London","address_road":"Wyndcliff Road"}}]});

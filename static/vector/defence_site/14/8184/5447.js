@@ -1,0 +1,1 @@
+bombsightVectorTile("defence_site",14,8184,5447,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.1611,51.5135]},"properties":{"id":23,"defence_type":"Ancillary Site","description":"1949 3 x explosives storehouses [possibly Home Guard]."}}]});

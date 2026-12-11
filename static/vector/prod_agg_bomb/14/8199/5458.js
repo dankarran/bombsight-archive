@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8199,5458,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1542,51.3652]},"properties":{"id":34850,"type":"XB","address":"Daltons Road, Crockenhill CP, Sevenoaks, Kent","address_road":"Daltons Road"}}]});

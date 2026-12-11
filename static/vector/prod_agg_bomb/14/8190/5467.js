@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8190,5467,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.0264,51.2422]},"properties":{"id":7364,"type":"PMINE","address":"Hurst Green, Tandridge, Surrey"}}]});

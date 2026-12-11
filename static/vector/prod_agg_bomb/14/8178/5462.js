@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8178,5462,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2868,51.3116]},"properties":{"id":7871,"type":"XB","address":"Farm Lane, Ashtead, Mole Valley, Surrey","address_road":"Farm Lane"}}]});

@@ -1,0 +1,1 @@
+bombsightVectorTile("prod_agg_bomb",14,8199,5454,{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[0.1609,51.4142]},"properties":{"id":34609,"type":"XB","address":"Access to Stonehill Farm, Wilmington CP, Dartford, Kent","address_road":"Access to Stonehill Farm"}}]});

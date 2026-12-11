@@ -28,6 +28,7 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   * Missing all /bombs/* detail pages ([sample](http://bombsight-web.s3-website-eu-west-1.amazonaws.com/bombs/10016/))
 * Mapping and data
   * Geoserver needs restarting/replacing (possibly with static)
+    * Clickable bomb and defence site markers now load from static files (see [Static vector tiles](#static-vector-tiles)), so the home page map no longer needs Geoserver
   * Update Leaflet to newer version (currently 0.4.5!)
   * Area pages
     * Add bomb layers to zoom 15 (for smaller wards)
@@ -127,3 +128,15 @@ To copy tiles cached by GeoWebCache into a static TMS directory structure:
 ```
 python scripts/gwc_to_tms.py geoserver/data/gwc/sit_prod_agg_bomb static/tms/prod_agg_bomb
 ```
+
+### Static vector tiles
+
+At zoom 15 and above, the home page map shows clickable markers for bombs and defence sites. These used to come from Geoserver's WFS. They now load from static files made from the GeoJSON in `data/geojson`.
+
+The files are split into zoom-14 map tiles and written as small JavaScript files, not plain JSON, so they load with a `<script>` tag. That way the static bucket needs no CORS setup, and they also work in web archives. To regenerate them:
+
+```
+python scripts/geojson_to_tiles.py data/geojson static/vector
+```
+
+The output goes to `static/vector/<layer>/`: an `index.js` listing the tiles, plus `14/<x>/<y>.js` tile files. Upload it to the static bucket next to `tms/`. The map reads them from `VECTOR_URL`. Set `VECTOR_SOURCE = 'wfs'` on a page to switch back to a live Geoserver.

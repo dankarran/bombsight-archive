@@ -22,6 +22,8 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
 | Temporary (S3 http)           | http://bombsight-web.s3-website-eu-west-1.amazonaws.com   |
 | Temporary (S3 via CloudFront) | https://d3i7uuksfqccvr.cloudfront.net                     |
 
+For a record of the December 2026 work, including static markers, bomb detail pages and Google Ads removal, see [docs/2026-12-static-relaunch.md](docs/2026-12-static-relaunch.md).
+
 ### Remaining issues
 
 * Website

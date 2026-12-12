@@ -25,7 +25,7 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
 ### Remaining issues
 
 * Website
-  * Missing all /bombs/* detail pages ([sample](http://bombsight-web.s3-website-eu-west-1.amazonaws.com/bombs/10016/))
+  * Bomb detail pages (`/bombs/<id>/`) are now generated from the data (see [Bomb detail pages](#bomb-detail-pages)). Nearby memories and images from the original pages are not included
 * Mapping and data
   * Geoserver needs restarting/replacing (possibly with static)
     * Clickable bomb and defence site markers now load from static files (see [Static vector tiles](#static-vector-tiles)), so the home page map no longer needs Geoserver
@@ -53,7 +53,10 @@ NOTE: the website is gradually being rebuilt as a static snapshot, and not all f
   * **Possible fix:** use the current version, re-geocode the failed records (perhaps using the old coordinates where those aren't fallback points), then regenerate both the raster and vector tiles from the same file.
   * **Times differ by exactly 5 hours between the two versions** (e.g. 18:08 vs 23:08 UTC for the same incident). Check the time zone handling, and which one matches the source.
 * Weekly Bomb Census points (`week_bomb`): IDs changed between exports, but all 1,920 points are within 10 m of each other. Raster and markers agree, so no action is needed.
-* Aggregate Bomb Census points (`agg_bomb`): the current export rounds coordinates to 4 decimal places, which moves points by at most 7 m from the older export. Raster and markers agree, so no action is needed.
+* Aggregate Bomb Census points (`agg_bomb`): the current export rounds coordinates to 4 decimal places, which moves points by at most 7 m from the older export. Raster and markers agree, so no action is needed for that.
+  * 4 records (IDs 6406, 6523, 6553, 6647) have a start date of 1899-12-30, which looks like a null-date placeholder. Their end date (6 June 1941) is normal.
+  * Some reverse-geocoded addresses have the wrong postcode: 119 Hertfordshire addresses contain E20 (e.g. "Mimms Lane, E20, Hertfordshire", where E20 is Stratford). The coordinates look right, so only the address text is affected.
+  * 3,048 records fall outside the Greater London ward and borough boundaries (Epping Forest, Reigate and Banstead, St Albans and so on), so they have no ward or borough to link to.
 * Defence Sites (`defence_site`): `address` and `address_road` are empty for all 756 records. All `source_url` values are wrapped in stray quote marks.
 
 ## Data snapshot
@@ -154,6 +157,22 @@ python scripts/geojson_to_tiles.py data/geojson static/vector
 ```
 
 The output goes to `static/vector/<layer>/`: an `index.js` listing the tiles, plus `14/<x>/<y>.js` tile files. Upload it to the static bucket next to `tms/`. The map reads them from `VECTOR_URL`. Set `VECTOR_SOURCE = 'wfs'` on a page to switch back to a live Geoserver.
+
+### Bomb detail pages
+
+Each bomb in the aggregate and weekly datasets has a page at `/bombs/<id>/`, linked from the "Read more" link in the map popups. To regenerate them:
+
+```
+python scripts/generate_bomb_pages.py
+```
+
+This writes 33,293 pages to `web/bombs/` (about 440 MB), replacing what's there. It needs `shapely`. Each page shows the bomb type, source, date, present-day address and further details, with a breadcrumb to its present-day borough and ward. The script finds these by checking which ward boundary the bomb falls in, using the boundaries in the area pages under `web/explore/greater-london/`. Bombs outside Greater London get a breadcrumb that stops at Greater London.
+
+The page title is "<type> at <road>". Where there's no road, it's "<type> in <ward> ward, <borough>", or "<type> in <address>" outside Greater London.
+
+The small map on each page is drawn by `static/js/bomb.js`. It uses the same OpenStreetMap background as the other maps and loads nearby bombs from the [static vector tiles](#static-vector-tiles), so no GeoJSON is embedded in the pages. After changing `bomb.js`, upload it to the static bucket alongside `main.js`.
+
+First Night of the Blitz pages are left out while that dataset is hidden. When it's re-enabled, regenerate with `--include-day`, or its popups' "Read more" links will 404. To test locally against a local copy of `static/`, pass `--static-url http://localhost:8001/` and `--out-dir` somewhere outside `web/`.
 
 ### Google Ads
 
